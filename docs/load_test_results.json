@@ -1,0 +1,41 @@
+{
+  "num_events": 100,
+  "target_rate": 10,
+  "total_time_s": 3.06,
+  "throughput_eps": 32.7,
+  "avg_latency_ms": 30.6,
+  "max_latency_ms": 59.4,
+  "total_deltas": 200,
+  "theories": [
+    {
+      "statement": "User actions are generally successful",
+      "support_log_odds": 0.0,
+      "counter_log_odds": 0.0,
+      "sample_size": 40
+    },
+    {
+      "statement": "System events indicate stable operations",
+      "support_log_odds": 0.0,
+      "counter_log_odds": 0.0,
+      "sample_size": 40
+    },
+    {
+      "statement": "Observations correlate with expected patterns",
+      "support_log_odds": 0.0,
+      "counter_log_odds": 0.0,
+      "sample_size": 20
+    },
+    {
+      "statement": "Authentication flows are reliable",
+      "support_log_odds": 0.0,
+      "counter_log_odds": 0.0,
+      "sample_size": 40
+    },
+    {
+      "statement": "Error rates remain within acceptable bounds",
+      "support_log_odds": 0.0,
+      "counter_log_odds": 0.0,
+      "sample_size": 60
+    }
+  ]
+}

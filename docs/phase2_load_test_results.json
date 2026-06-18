@@ -1,0 +1,13 @@
+{
+  "sustained": {
+    "test": "sustained",
+    "num_events": 200,
+    "target_rate": 20,
+    "actual_rate": 20.0,
+    "total_time_s": 10.0,
+    "drain_time_s": 0.0,
+    "avg_throughput": 20.1,
+    "max_queue_depth": 1,
+    "throughput_matches_input": true
+  }
+}
